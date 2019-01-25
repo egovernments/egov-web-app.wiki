@@ -30,7 +30,7 @@ You shouldn’t just use words to describe what parts of the code have changed �
 If someone wonders why a line of code was created or edited, the commit message should make it clear.
 
 Commit message should be as follows:  
-[FEATURE: LOGICAL CHANGE SHORT DESCRIPTION]  
+FeatureName: Short description of you logical change
 Example:  
 `WORKFLOW: Added Employee Deactivate Dialog`
 
@@ -55,7 +55,7 @@ Signs you don’t need a feature branch:
 - When you’re working on a branch, make sure you run git pull frequently, (at least once a day) so that your branch doesn’t get left behind, and to decrease the likelihood of merge conflicts.
 
 **Pro tip:**
-If that seems like typing a lot of commands to remember, make some aliases in your shell’s profile.
+If that seems like typing a lot of commands to remember, make some [aliases](https://www.hostingadvice.com/how-to/set-command-aliases-linuxubuntudebian/) in your shell’s profile.
 
 ## References
 [Hartley Brody's Blog](https://blog.hartleybrody.com/git-small-teams/)
