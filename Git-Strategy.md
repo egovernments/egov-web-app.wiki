@@ -64,5 +64,5 @@ It also allowed us to catch mistakes sooner and keep problematic code from being
 Pro tip:
 If that seems like typing a lot of commands to remember, make some aliases in your shell’s profile.
 
-# References
+## References
 [Hartley Brody's Blog](https://blog.hartleybrody.com/git-small-teams/)
