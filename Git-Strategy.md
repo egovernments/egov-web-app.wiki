@@ -1,5 +1,5 @@
 ## Digit Development and Git Strategy
-Please go through the [Digit Strategy Document (https://docs.google.com/document/d/1KPngOfIGdqW55fAdAQ5zp5F1XAwWVqHaZH_sf9uJdeM/edit?usp=sharing) before proceeding to view the git strategy for frontend development.
+Please go through the [Digit Strategy Document](https://docs.google.com/document/d/1KPngOfIGdqW55fAdAQ5zp5F1XAwWVqHaZH_sf9uJdeM/edit?usp=sharing) before proceeding to view the git strategy for frontend development.
 
 ## Review all the changes (diffs) before a commit
 Every single change before you stage or commit something. 
