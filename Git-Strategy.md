@@ -54,7 +54,7 @@ Signs you don’t need a feature branch:
 - Previous/future commits won’t affect this commit
 - When you’re working on a branch, make sure you run git pull frequently, (at least once a day) so that your branch doesn’t get left behind, and to decrease the likelihood of merge conflicts.
 
-Pro tip:
+**Pro tip:**
 If that seems like typing a lot of commands to remember, make some aliases in your shell’s profile.
 
 ## References
