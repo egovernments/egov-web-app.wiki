@@ -41,25 +41,18 @@ It happens to the best of us. Just use:
 which gives you a vim editor to change the last commit’s message.
 
 ## Use Feature Branches
-If you’ll be making multiple commits that are related to each other, they belong on a separate branch. One of the nicest things about using branches is that both Github and Bitbucket support Pull Requests which allow for a discussion about a collection of commits, before they’re merged back into master.
-
-Using branches makes the merge into master feel very concrete and important. It gives you a chance to see all of your final changes while ignoring work-in-progress commits. It also means that the master branch is always ready to deploy, with no half-ready changes mixed into the code.
+If you’ll be making multiple commits that are related to each other, they belong on a separate branch. eGov is using Github which supports *Pull Requests* which allow for a discussion about a collection of commits, before they’re merged back into master.
 
 Signs you should be using a branch:
+- You will be committing “work in progress” changes to save progress that leave your application in a broken state and shouldn’t go to production
+- There will take multiple logical changes to the codebase that are part of a larger project
+- There will be several commits in a row that all depend on each other and should be in order
 
-You will be committing “work in progress” changes to save progress that leave your application in a broken state and shouldn’t go to production
-There will take multiple logical changes to the codebase that are part of a larger project
-There will be several commits in a row that all depend on each other and should be in order
-Signs you don’t need a feature branch – that is, it’s okay to commit to master:
-
-You’re making a small change that fits nicely inside one commit
-Bug fixes/hot fixes for fixing typos, etc
-Previous/future commits won’t affect this commit
-When you’re working on a branch, make sure you run git pull origin master frequently, (at least once a day) so that your branch doesn’t get left behind, and to decrease the likelihood of merge conflicts.
-
-Once we switched to using branches, we found that we spent a lot more time reading each others’ code. This helped us learn from each other and gave us all a chance to recognize new or potentially troubling idioms and have a discussion around them, “in the code”.
-
-It also allowed us to catch mistakes sooner and keep problematic code from being merged into master and shipped to production.
+Signs you don’t need a feature branch:
+- You’re making a small change that fits nicely inside one commit
+- Bug fixes/hot fixes for fixing typos, etc
+- Previous/future commits won’t affect this commit
+- When you’re working on a branch, make sure you run git pull frequently, (at least once a day) so that your branch doesn’t get left behind, and to decrease the likelihood of merge conflicts.
 
 Pro tip:
 If that seems like typing a lot of commands to remember, make some aliases in your shell’s profile.
