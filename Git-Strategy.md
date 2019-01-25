@@ -1,3 +1,6 @@
+## Digit Development and Git Strategy
+Please go through the [Digit Strategy Document (https://docs.google.com/document/d/1KPngOfIGdqW55fAdAQ5zp5F1XAwWVqHaZH_sf9uJdeM/edit?usp=sharing) before proceeding to view the git strategy for frontend development.
+
 ## Review all the changes (diffs) before a commit
 Every single change before you stage or commit something. 
 
@@ -30,8 +33,8 @@ You shouldnâ€™t just use words to describe what parts of the code have changed â
 If someone wonders why a line of code was created or edited, the commit message should make it clear.
 
 Commit message should be as follows:  
-FeatureName: Short description of you logical change
-Example:  
+`FeatureName: Short description of you logical change`  
+*Example:*  
 `WORKFLOW: Added Employee Deactivate Dialog`
 
 **Pro tip:**  
